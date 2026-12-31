@@ -1,0 +1,79 @@
+.diagram-card {
+  margin: 34px 0;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #0c1b16;
+  border: 1px solid rgba(12, 27, 22, 0.9);
+  box-shadow: 0 26px 54px -30px rgba(8, 25, 18, 0.6);
+  color: #edf4ef;
+}
+
+.diagram-head {
+  padding: 20px 24px 14px;
+  background: linear-gradient(180deg, #10241c 0%, #0c1b16 100%);
+}
+
+.diagram-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  color: #8aa398;
+  margin-bottom: 8px;
+}
+
+.diagram-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold-bright);
+  box-shadow: 0 0 0 3px rgba(230, 180, 85, 0.14);
+}
+
+.diagram-head h4 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #f5f1e6;
+  letter-spacing: -0.01em;
+}
+
+.diagram-canvas {
+  padding: 0 8px;
+  background: #0c1b16;
+}
+
+.dg-svg {
+  width: 100%;
+  height: auto;
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+.dg-text {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  user-select: none;
+}
+
+.diagram-card figcaption {
+  padding: 14px 24px 20px;
+  font-size: 13px;
+  line-height: 1.8;
+  color: #a9beb3;
+  background: #0c1b16;
+  border-top: 1px solid rgba(255, 255, 255, 0.055);
+  margin-top: 4px;
+}
+
+.diagram-card figcaption::before {
+  content: '读图：';
+  color: var(--gold-bright);
+  font-weight: 600;
+  margin-right: 3px;
+}

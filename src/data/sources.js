@@ -1,0 +1,200 @@
+export const sourceGroups = [
+  {
+    id: 'primary',
+    title: '原始教学与官方资源',
+    titleEn: 'Primary Sources',
+    description: 'ICT 本人公开发布的内容。学习任何二手总结之前，建议先至少完整看过其中一套系列。',
+    color: '#0f6b4d',
+    items: [
+      {
+        name: 'The Inner Circle Trader · 官方网站',
+        url: 'https://theinnercircletrader.com/',
+        desc: 'Michael J. Huddleston 的官方主页，提供免费资料库（ICT Free Library / Compendium）与核心课程入口。',
+        tag: '官方',
+      },
+      {
+        name: 'The Inner Circle Trader · YouTube 频道',
+        url: 'https://www.youtube.com/channel/UCtjxa77NqamhVC8atV85Rog',
+        desc: '原始教学视频的主要发布地，包括 2022 Mentorship、Market Maker Primer、Core Content 与各年度系列。',
+        tag: '官方',
+      },
+      {
+        name: 'ICT 2022 Mentorship 完整播放列表',
+        url: 'https://www.youtube.com/playlist?list=PLVgHx4Z63paYiFGQ56PjTF1PGePL3r69s',
+        desc: '约 41 集，2022 模型与大量核心概念的来源。建议在 Market Maker Primer 之后按顺序观看。',
+        tag: '官方',
+      },
+      {
+        name: 'Market Maker Primer Course 播放列表',
+        url: 'https://www.youtube.com/playlist?list=PLVgHx4Z63paah1dHyad1OMJQJdm6iP2Yn',
+        desc: '约 24 集的入门系列，覆盖风险、结构、Killzone、偏向、SMT、OTE 等基础主题。',
+        tag: '官方',
+      },
+      {
+        name: 'ICT Mentorship 2022 Introduction',
+        url: 'https://www.youtube.com/watch?v=kt6V4ai60fI',
+        desc: '2022 Mentorship 的开篇，Huddleston 说明学习心态、模型简化与对“保证盈利”的态度。',
+        tag: '官方',
+      },
+      {
+        name: 'Edge of ICT · 2022 Mentorship 逐集文字稿',
+        url: 'https://edgeofict.com/learn/mentorship-2022',
+        desc: '2022 课程的逐集时间轴与英文文字稿，适合配合原视频精读；也收录后续年度课程与 X Spaces。',
+        tag: '文字稿',
+      },
+      {
+        name: 'Edge of ICT · Time Based Setups and Models（2023-05-06）',
+        url: 'https://edgeofict.com/learn/ict-spaces/02-time-based-setups-and-models',
+        desc: 'Killzone、Silver Bullet、宏观窗口与最后交易小时的课程预览文字稿。',
+        tag: '文字稿',
+      },
+      {
+        name: 'Edge of ICT · Silver Bullet（2023-05-15）',
+        url: 'https://edgeofict.com/learn/mentorship-2023/29-silver-bullet-time-based-trading-model-may-15',
+        desc: 'Silver Bullet 三个窗口与“空间”框架（10 handles / 15 pips）的逐段文字记录。',
+        tag: '文字稿',
+      },
+    ],
+  },
+  {
+    id: 'study',
+    title: '学习笔记与概念图谱',
+    titleEn: 'Study Companions',
+    description: '第三方整理的概念解释、时间表与图解。它们有助于查漏补缺，但请记住：每个站点的口径可能不同，以原始教学与你的回测为准。',
+    color: '#2563a8',
+    items: [
+      {
+        name: 'ICT Killzone · ICT Concepts: Core List & A–Z Glossary',
+        url: 'https://www.ictkillzone.com/ict-concepts',
+        desc: '按主题整理的核心概念、定义与常见误区，讨论“机构意图”叙事时较为审慎，并标注了 SMC 与 ICT 的术语差异。',
+        tag: '概念',
+      },
+      {
+        name: 'ICT Killzone · ICT Kill Zones: All 4 Killzone Times',
+        url: 'https://www.ictkillzone.com/ict-kill-zones',
+        desc: '四大 Killzone 的纽约/伦敦/UTC 时间与夏令时说明，并明确列出了不同来源对亚洲与纽约窗口的分歧。',
+        tag: '时间',
+      },
+      {
+        name: 'ICT Killzone · ICT Macro Times',
+        url: 'https://www.ictkillzone.com/ict-macro-times',
+        desc: '八个宏观窗口的时间、嵌套关系与用途，强调“宏观窗口不是信号”。',
+        tag: '时间',
+      },
+      {
+        name: 'ICT Killzone · ICT Silver Bullet（2026-12-27 更正）',
+        url: 'https://www.ictkillzone.com/ict-silver-bullet',
+        desc: 'Silver Bullet 的规则、时间与版本演变，并记录了对“下午窗口 14:00–15:00 而非 15:00–16:00”的更正。',
+        tag: '模型',
+      },
+      {
+        name: 'ICT Killzone · ICT 2022 Model',
+        url: 'https://www.ictkillzone.com/ict-2022-model',
+        desc: '2022 模型的步骤化解释：扫荡、位移、MSS、FVG/CE 与目标。',
+        tag: '模型',
+      },
+      {
+        name: 'ICT Killzone · ICT PD Array Matrix',
+        url: 'https://www.ictkillzone.com/ict-pd-array',
+        desc: 'PD Array 的分类、层级与用法概览，适合与本站「PD Arrays」章节对照阅读。',
+        tag: '阵列',
+      },
+      {
+        name: 'Smart Money Assistant · 2022 Mentorship Model',
+        url: 'https://smartmoneyassistant.com/models/2022-mentorship-model',
+        desc: '按视频日期逐条核对 2022 模型规则演变的笔记站点，引用具体集数与时间点。',
+        tag: '模型',
+      },
+      {
+        name: 'Smart Money Assistant · Silver Bullet',
+        url: 'https://smartmoneyassistant.com/models/silver-bullet',
+        desc: '详细记录 Silver Bullet 从 2023-03 到 2023-09 的规则变化、窗口加入日期与不同版本的“空间”要求。',
+        tag: '模型',
+      },
+      {
+        name: 'DT Academy · ICT Concepts（免费课程大纲）',
+        url: 'https://www.thedtterminal.com/academy/courses/ict-concepts',
+        desc: '从流动性、结构、订单块、OTE 到 Killzone 的课程结构，适合作为学习顺序参考。',
+        tag: '课程',
+      },
+      {
+        name: 'Taking Prophets · What is ICT trading?',
+        url: 'https://www.takingprophets.com/learn/ict-trading',
+        desc: '对核心 ICT 概念与模型的简明概览，包括 CISD、SMT、Killzone 与宏观窗口。',
+        tag: '概览',
+      },
+      {
+        name: 'FundedEnigma · ICT Power of Three',
+        url: 'https://www.fundedenigma.com/education/ict-concepts-decoded/power-of-three',
+        desc: '用 290 个 NQ 交易日检验 PO3 形态的教学统计，包含午夜开盘、三检查点与样本局限说明。',
+        tag: '统计',
+      },
+      {
+        name: 'FundedEnigma · ICT Optimal Trade Entry',
+        url: 'https://www.fundedenigma.com/education/ict-concepts-decoded/optimal-trade-entry',
+        desc: '用 NQ 历史数据讲解处理区间、溢价折价、OTE 62–79% 带与 70.5% 中轴，并明确提醒其非神奇数字。',
+        tag: '统计',
+      },
+      {
+        name: 'Vantage Markets · What Is ICT Trading?',
+        url: 'https://www.vantagemarkets.com/academy/ict-trading/',
+        desc: '较审慎的入门概览：介绍 ICT 的常见概念、Killzone 时间表与风险，同时强调扫荡不是独立反转信号。',
+        tag: '概览',
+      },
+    ],
+  },
+  {
+    id: 'evidence',
+    title: '验证、回测与批判',
+    titleEn: 'Evidence & Critique',
+    description: '把 ICT 放进数据里检验的研究、回测与批判性讨论。它们不是“反 ICT 宣传”，而是帮助你理解规则、成本、样本与过拟合。',
+    color: '#b7791f',
+    items: [
+      {
+        name: 'StatOasis · I Backtested ICT / Smart Money Concepts: What Survives',
+        url: 'https://statoasis.com/overfit/research/ict-backtest-what-survives',
+        desc: '把 OB、FVG、流动性扫荡与 OTE 写成固定规则，在 SPY/QQQ/DIA/IWM 日线上运行 648 个回测组合；在 SPY 上未发现显著超额收益。作者明确说明日线与主观判断的局限。',
+        tag: '回测',
+      },
+      {
+        name: 'Quant for Free · ICT Strategy Backtest: 79 Setups on ES and NQ',
+        url: 'https://quant4free.com/analysis/ict-strategy-backtest',
+        desc: '对一项公开测试的复核：2022 模型、伦敦版本与 Silver Bullet 在 ES/NQ 1 分钟数据（2014–2026）上按固定规则运行，默认规则下利润因子 0.66–0.94。',
+        tag: '回测',
+      },
+      {
+        name: 'Build Alpha · How to Backtest ICT and Smart Money Concepts',
+        url: 'https://www.buildalpha.com/backtest-ict-and-smc/',
+        desc: '从量化实现角度讨论 FVG、流动性扫荡与 BOS 的可测试定义，指出参数模糊、偏差与“能回测不等于已验证”。',
+        tag: '方法',
+      },
+      {
+        name: 'Kagels Trading · ICT Trading: Silver Bullet, Killzones and What Holds Up',
+        url: 'https://kagels-trading.com/blog/ict-trading/',
+        desc: '对 ICT 的批判性检视：区分可观察的价格行为与不可验证的算法叙事，并讨论 FVG 回补、Killzone 与 Silver Bullet 的实证问题。',
+        tag: '批判',
+      },
+      {
+        name: 'MPM Research · Does the Fair Value Gap Strategy Work?',
+        url: 'https://mpmmarkets.com/research/does-the-fair-value-gap-strategy-work',
+        desc: '在多个期货市场与周期上回测 FVG：价格反应存在，但可交易的稳定优势并不明显。',
+        tag: '研究',
+      },
+      {
+        name: 'Synergy Trading · Does the ICT Trading Strategy Work?',
+        url: 'https://synergytrading.net/blog/does-the-ict-trading-strategy-work-our-backtest-verdict',
+        desc: '对 FVG、订单块等 ICT/SMC 形态的实验室回测与结论（结果偏负面，供对照阅读）。',
+        tag: '回测',
+      },
+      {
+        name: 'Tangirala (2026) · Do Smart Money Concepts Predict Returns? Evidence from S&P 500',
+        url: 'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7483658',
+        desc: '一篇评估 SMC/ICT 方法在标普 500 上预测能力的工作论文（SSRN，2026）。建议自行阅读摘要与数据方法后再引用结论。',
+        tag: '论文',
+      },
+    ],
+  },
+];
+
+export const sourceCount = sourceGroups.reduce((sum, g) => sum + g.items.length, 0);
+export const sourcesVerifiedAt = '2026-12-31';
