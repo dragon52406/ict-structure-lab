@@ -4,6 +4,15 @@
 
 > 本站仅用于金融教育与学习研究，不构成投资建议、交易推荐或收益承诺。交易有风险，杠杆产品可能导致本金全部损失。
 
+## 在线访问
+
+- 网站地址：<https://dragon52406.github.io/ict-structure-lab/>
+- 代码仓库：<https://github.com/dragon52406/ict-structure-lab>
+- 托管方式：GitHub Pages（公开仓库，自动 HTTPS）
+- 自动部署：推送到 `main` 分支后，GitHub Actions 工作流 `.github/workflows/deploy-pages.yml` 会自动执行 `npm ci && npm run build`，并将 `dist/` 发布到 GitHub Pages；也可以在仓库的 **Actions → Deploy to GitHub Pages → Run workflow** 手动触发。
+
+由于站点使用相对路径（`base: './'`）与 `HashRouter`，部署在 `/ict-structure-lab/` 子路径下无需额外配置。
+
 ## 网站包含什么
 
 - **8 大模块 · 40 节系统课程**：认识 ICT → 流动性 → 市场结构 → PD Arrays → 时间与价格 → 交易模型 → 风险管理与执行 → 回测、验证与进阶。
@@ -135,6 +144,7 @@ ict-structure-lab/
 - 19 张示意图逐张截图检查文字与元素重叠；
 - 57+ 项交互检查：课程章节锚点、术语搜索/分类/加载更多、课程小测与完成状态持久化、时段时钟时间旅行与筛选、仓位计算器（含预设、错误目标、最小单位不足警告）、检查清单否决与持久化、期望值实验室、OTE 计算器、模型切换与清单、完整 10 题自测流程、证据页滚动与来源计数、移动端菜单等；
 - 浏览器控制台无错误。
+- 线上部署后再次通过无头 Chrome 验证：首页、课程、示意图、时段时钟、术语搜索、自测流程与移动端均正常，12/12 项线上检查通过，无控制台错误或失败请求。
 
 测试脚本位于临时目录，不属于项目交付物。
 
